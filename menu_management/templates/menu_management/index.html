@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample view page</title>
+</head>
+<body>
+    <a href="{% url 'RestaurantForms' %}"><button>Create restaurant</button></a>
+    <p>Hii Everybody</p>
+    <table border="1">
+        <tr>
+            <th>name</th>
+            <th>Address</th>
+            <th>Status</th>
+        </tr>
+        {% for restaurant in restaurants %}
+        <tr>
+            <td>{{restaurant.name}}</td>
+            <td>{{restaurant.address}}</td>
+            {% if restaurant.is_open %}
+                <td>Opened</td>
+            {% else %}
+                <td>Closed</td>
+            {% endif %}
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

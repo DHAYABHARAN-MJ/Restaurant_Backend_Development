@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create restaurant</title>
+</head>
+<body>
+    <form action="" method="post">
+        {% csrf_token %}
+        <label for="name">Restaurant Name:</label>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="address">Address:</label>
+        <textarea name="address" id="address"></textarea><br>
+
+        <label for="contact_number">Contact Number:</label>
+        <input type="contact_number" id="contact_number" name="contact_number">
+
+        <label for="is_open">Opened:</label>
+        <select name="is_open" id="is_open">
+            <option value="1">Opened</option>
+            <option value="0">Closed</option>
+        </select>
+        <input type="submit" value="submit">
+    </form>
+</body>
+</html>
